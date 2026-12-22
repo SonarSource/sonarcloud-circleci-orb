@@ -24,7 +24,7 @@ jobs:
           secrets: |
             development/github/token/{REPO_OWNER_NAME_DASH}-lock token | lock_token;
             development/kv/data/slack token | slack_api_token;
-      - uses: sonarsource/gh-action-lt-backlog/ToggleLockBranch@18715bcefb559c2bed801ca30edae47f318c98ad # v2
+      - uses: sonarsource/gh-action-lt-backlog/ToggleLockBranch@17fa4abbc8d5222d95453bac258bbd1dc2cd0dc4 # v2
         with:
           github-token: ${{ fromJSON(steps.secrets.outputs.vault).lock_token }}
           slack-token: ${{ fromJSON(steps.secrets.outputs.vault).slack_api_token }}
